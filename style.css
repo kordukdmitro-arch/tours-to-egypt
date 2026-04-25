@@ -1,0 +1,22 @@
+.product{
+    padding: 20px;
+    border: 1px solid white;
+    background-color: azure;
+    width: 500px;
+}
+nav a{
+    display: inline-block;
+    border: 1px solid bisque;
+    background-color: aqua;
+    padding: 10px;
+    margin: 25px; 
+    border-radius: 50%;
+}
+nav{
+    background-color: white;
+    padding: 10px; 
+    text-align: center;
+}
+nav a:hover{
+    background-color:blanchedalmond
+}
